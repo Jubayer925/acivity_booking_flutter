@@ -5,7 +5,6 @@ import 'package:fahader1/features/checkout/controller/check_out_controller.dart'
 import 'package:fahader1/features/checkout/view/widget/ckout_item_detail_card.dart';
 import 'package:fahader1/util/app_colors/app_colors.dart';
 import 'package:fahader1/util/app_images/app_images.dart';
-import 'package:fahader1/util/helper/tap_payment_ck_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:dotted_line/dotted_line.dart';
@@ -92,7 +91,7 @@ class _CheckoutScreenState extends State<CheckoutScreen> {
                     if(success) {
 
                       ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text("Please wait for the payment page ...")));
-                      createTapCharge(context, amountDetails?.totalAmount, controller.cartModel?.orderId, controller.invoiceId, controller);
+                      //createTapCharge(context, amountDetails?.totalAmount, controller.cartModel?.orderId, controller.invoiceId, controller);
 
                     }
 

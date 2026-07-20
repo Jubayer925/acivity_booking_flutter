@@ -2,7 +2,6 @@ import 'package:dotted_line/dotted_line.dart';
 import 'package:fahader1/common/widgets/custom_network_image.dart';
 import 'package:fahader1/features/checkout/controller/check_out_controller.dart';
 import 'package:fahader1/util/app_constants/app_constants.dart';
-import 'package:fahader1/util/helper/tap_payment_ck_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
@@ -171,13 +170,13 @@ class GiftPaymentDialogue extends StatelessWidget {
                             if (success) {
                               ScaffoldMessenger.of(context).showSnackBar(
                                   SnackBar(content: Text("Please wait for the payment...".tr)));
-                              createTapCharge(
-                                context,
-                                controller.totalAmount.value.toString(),
-                                controller.orderId.value.toString(),
-                                controller.invoiceId.value.toString(),
-                                checkOutController,
-                              );
+                              // createTapCharge(
+                              //   context,
+                              //   controller.totalAmount.value.toString(),
+                              //   controller.orderId.value.toString(),
+                              //   controller.invoiceId.value.toString(),
+                              //   checkOutController,
+                              // );
                             } else {
                               Get.snackbar("Error".tr, "Something went wrong".tr);
                             }
