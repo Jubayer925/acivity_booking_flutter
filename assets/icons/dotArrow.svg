@@ -1,0 +1,17 @@
+<svg width="9" height="11" viewBox="0 0 9 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_5028_4855" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="9" height="11">
+<circle cx="0.862425" cy="0.862395" r="0.862395" fill="#02324F"/>
+<circle cx="0.862395" cy="0.862395" r="0.862395" transform="matrix(-1 0 0 1 6.03699 6.46826)" fill="#02324F"/>
+<circle cx="3.01889" cy="3.01889" r="0.862395" fill="#02324F"/>
+<circle cx="0.862395" cy="0.862395" r="0.862395" transform="matrix(-1 0 0 1 3.88054 8.62427)" fill="#02324F"/>
+<circle cx="5.17422" cy="5.17465" r="0.862395" fill="#02324F"/>
+<circle cx="3.01889" cy="0.862395" r="0.862395" fill="#02324F"/>
+<circle cx="0.862395" cy="0.862395" r="0.862395" transform="matrix(-1 0 0 1 3.88054 6.46826)" fill="#02324F"/>
+<circle cx="5.17422" cy="3.01889" r="0.862395" fill="#02324F"/>
+<circle cx="0.862395" cy="0.862395" r="0.862395" transform="matrix(-1 0 0 1 1.7252 8.62427)" fill="#02324F"/>
+<circle cx="7.33069" cy="5.17465" r="0.862395" fill="#02324F"/>
+</mask>
+<g mask="url(#mask0_5028_4855)">
+<rect x="-3.01826" y="-1.72437" width="13.3671" height="13.7983" fill="white"/>
+</g>
+</svg>
